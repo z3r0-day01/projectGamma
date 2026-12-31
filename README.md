@@ -34,7 +34,7 @@ However, we’ll only cover the flagship and add to it.
 
 ## Flagship
 
-**Decaying Energetic Remembering Selective Stateful Space Double Filter V2**  
+**Decaying Energetic Remembering Selective Stateful Space Double Filter v3.3**  
 **DERS3DFv3.3**
 
 Math being re-added soon.
@@ -73,23 +73,28 @@ AA-BBB-C-DD
 ```
 
 An outer loop runs up to 3 times, limited to 32 total loops including inner loops.
+Basically...
+A combination that can be dubbed: "Cycled Middle-Sequence"
 
-By Deepmind ([Bae et al., 2025](https://arxiv.org/abs/2507.10524)).
+Originally Inspired by Deepmind ([Bae et al., 2025](https://arxiv.org/abs/2507.10524)).
+
+God I suck at writing.
 
 ### Mixture of Experts (KEPT!)
 
 8 routed + 1 shared.
 
+(LERCM_Recog + ArtithLang) + Abstract
+
 Routed:
-- (LERCM_Recog + ArtithLang) + Abstract
-- Logic
-- Emotion
-- Rationality
-- Creativity
-- (vague/general) Morality
-- Recog/Memory-Recall
-- Arithmetic
-- Human Language
+- Logic - Formal Logic and all that
+- Emotion - How emotions work and synthetic sympathy
+- Rationality - Rational Thought and stuff
+- Creativity - How to be creative and test stuff
+- (vague/general) Morality - General Ethics
+- Recog/Memory-Recall - Remembering things
+- Arithmetic - Math stuff
+- Human Language - NLP/Reading stuff.
 
 Shared:
 - Abstract Shared Expert
@@ -108,3 +113,19 @@ Routing limits:
 ### DeepEmbeddings (KEPT, but used differently)
 
 Vector factorization of matrices for disk storage and temporary use in RAM.
+
+---
+
+Copyright 2026 Z3r0_DaYz Research Group
+
+   Licensed under the Apache License, Version 2.0 (the "License");
+   you may not use this file except in compliance with the License.
+   You may obtain a copy of the License at
+
+       http://www.apache.org/licenses/LICENSE-2.0
+
+   Unless required by applicable law or agreed to in writing, software
+   distributed under the License is distributed on an "AS IS" BASIS,
+   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   See the License for the specific language governing permissions and
+   limitations under the License.

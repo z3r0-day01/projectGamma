@@ -19,7 +19,7 @@ Research Initiative for Free Thought, Education, and Learning. (RIFTEL).
 - Softmax Alternatives
 - Open Knowledge Format (for training data, RAG, etc.)
 - Vector Databases
-- Mixture of Recursions (3 unique layers, 1 round min each, 6 round max each. Layer-Time = 3-18 rounds.)
+- Mixture of Recursions (X unique layers, {0|1|J} round min each, N round max each. Layer-Time = {0|X}-{X*N|K} rounds.)
 - Mixture of Experts
 - Contrastive Predictive Coding
 - TurboQuant
@@ -80,8 +80,8 @@ Blocks are also separated into context groups.
 
 ### Dual Mixture of Recursions (KEPT: OG by Deepmind)
 
-3 unique layers.  
-Each layer loops recursively 1x minimum, 4x maximum.
+Some X unique layers.  
+Each layer loops recursively Jx minimum, Nx maximum.
 
 Example:
 
@@ -90,7 +90,7 @@ Example:
 3*(2[1],3[2],0[3],1[4]) with 4 unique layers
 ```
 
-### Recursive block (MoR-inspired)
+### Example Explanation:
 
 - **Distinct layers:** 4 (`L1`–`L4`)
 - **One cycle:** `L1 → L1 → L2 → L2 → L2 → L4` (`L3` is skipped)
@@ -98,7 +98,7 @@ Example:
 - **Repetition:** Up to 3 cycles
 - **Routing:** Per-Token!
 
-An outer loop runs up to 3 times, limited to 32 total loops including inner loops.
+An outer loop runs up to M times, limited to 32 total loops including inner loops.
 Basically...
 A combination that can be dubbed: "Cycled Middle-Sequence"
 

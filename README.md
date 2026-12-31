@@ -34,7 +34,7 @@ However, we’ll only cover the flagship and add to it.
 
 ## Flagship
 
-The plan is for gamma-1-pros-350m-\[mmdd\] (or I may do 480m) to be the flagship model by... whenever the last Wednesday of May is. That seems like a good arbitrary date!    
+The plan is for gamma-1-pros-480m-\[mmdd\] to be the flagship model by... whenever the last Wednesday of May is. That seems like a good arbitrary date!    
 For now, we're making gamma-1-mini-{250|280|300|350}m with:    
 128M dedicated parameters for the 8 Unique "Blocks." 16M each.   
 In the future, when I have money and stuff, I plan to make gamma-1-pros-1b, pros-2b, prom-3b, prom-7b, and prol-12b. Alongside gamma-1-self-1b (basically just a mimic of myself ig), gamma-1-nano-80m (simpler), gamma-1-lite-ti (IF I can get it on the TI-84 Plus CE, natively), and gamma-1-media-3b (trained on Social Media, 4chan, CS2, Degeneracy, etc. because, and I quote, "What can go wrong?").   
@@ -48,7 +48,8 @@ We will use:
 - Quantized Checkpoints
 - Experimental Checkpoints (For ablations!)
 
-Also, I am personally running Distillation and RLHF in Kaggle!!! (Yay?)
+Also, I am personally running Distillation and RLHF in Kaggle!!! (Yay?)   
+I personally wish to attempt ArXiv publication once I finish all my experiments and ablations.
 
 ##**Decaying Energetic Remembering Selective Stateful Space Double Filter v3.3**    
 **DERS3DFv3.3**
@@ -85,11 +86,17 @@ Each layer loops recursively 1x minimum, 4x maximum.
 Example:
 
 ```text
-AA-BBB-C-DD
-OR...
 (11-222-4)-(11-222-4)-(11-222-4) (it can fully skip some layers) 
 3*(2[1],3[2],0[3],1[4]) with 4 unique layers
 ```
+
+### Recursive block (MoR-inspired)
+
+- **Distinct layers:** 4 (`L1`–`L4`)
+- **One cycle:** `L1 → L1 → L2 → L2 → L2 → L4` (`L3` is skipped)
+- **Per-cycle counts:** `L1: 2, L2: 3, L3: 0, L4: 1`
+- **Repetition:** Up to 3 cycles
+- **Routing:** Per-Token!
 
 An outer loop runs up to 3 times, limited to 32 total loops including inner loops.
 Basically...

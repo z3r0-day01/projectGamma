@@ -2,7 +2,7 @@
 
 ## Updated. Again. (I finished the math tho.)
 
-Z3r0_DaYz Software Group & Z3r0_DaYz Intelligence Research Group (Aka just one person)
+Z3r0_DaYz Software Group & Z3r0_DaYz Intelligence Research Group (Aka just one person) <br>
 Research Initiative for Free Thought, Education, and Learning. (RIFTEL).
 
 ---

@@ -34,7 +34,23 @@ However, we’ll only cover the flagship and add to it.
 
 ## Flagship
 
-**Decaying Energetic Remembering Selective Stateful Space Double Filter v3.3**  
+The plan is for gamma-1-pros-350m-\[mmdd\] (or I may do 480m) to be the flagship model by... whenever the last Wednesday of May is. That seems like a good arbitrary date!    
+For now, we're making gamma-1-mini-{250|280|300|350}m with:    
+128M dedicated parameters for the 8 Unique "Blocks." 16M each.   
+In the future, when I have money and stuff, I plan to make gamma-1-pros-1b, pros-2b, prom-3b, prom-7b, and prol-12b. Alongside gamma-1-self-1b (basically just a mimic of myself ig), gamma-1-nano-80m (simpler), gamma-1-lite-ti (IF I can get it on the TI-84 Plus CE, natively), and gamma-1-media-3b (trained on Social Media, 4chan, CS2, Degeneracy, etc. because, and I quote, "What can go wrong?").   
+For context and as a disclaimer: I am not a professional at anything except being stupid and trying stupid things.
+
+We will use:
+- Training Checkpoints
+- Intermediate Checkpoints
+- Final/base Model Checkpoints
+- Fine-tuning Checkpoints
+- Quantized Checkpoints
+- Experimental Checkpoints (For ablations!)
+
+Also, I am personally running Distillation and RLHF in Kaggle!!! (Yay?)
+
+##**Decaying Energetic Remembering Selective Stateful Space Double Filter v3.3**    
 **DERS3DFv3.3**
 
 Math being re-added soon.

@@ -70,6 +70,9 @@ Example:
 
 ```text
 AA-BBB-C-DD
+OR...
+(11-222-4)-(11-222-4)-(11-222-4) (it can fully skip some layers) 
+3*(2[1],3[2],0[3],1[4]) with 4 unique layers
 ```
 
 An outer loop runs up to 3 times, limited to 32 total loops including inner loops.

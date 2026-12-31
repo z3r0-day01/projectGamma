@@ -95,7 +95,7 @@ An outer loop runs up to 3 times, limited to 32 total loops including inner loop
 Basically...
 A combination that can be dubbed: "Cycled Middle-Sequence"
 
-Originally Inspired by Deepmind ([Bae et al., 2025](https://arxiv.org/abs/2507.10524)).
+Originally Inspired by Bae et al.’s Mixture-of-Recursions. ([Bae et al., 2025](https://arxiv.org/abs/2507.10524)).
 
 God I suck at writing.
 

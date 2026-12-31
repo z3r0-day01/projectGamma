@@ -1,14 +1,11 @@
-# Project Gamma (Project Orange River)
+# Project Gamma
 
-## Executive Overview (EDIT BY A HUMAN: What type of Edgy Nonsense did CoPilot do?)
+## Updated. Again. (I finished the math tho.)
 
-Hallucinations here are crazy.
-
-Z3r0_DaYz Software Group & Z3r0_DaYz Intelligence Research Group
+Z3r0_DaYz Software Group & Z3r0_DaYz Intelligence Research Group (Aka just one person)
+Research Initiative for Free Thought, Education, and Learning. (RIFTEL).
 
 ---
-
-PROJECT ORANGE_RIVER  
 
 ## Ideas
 
@@ -38,15 +35,15 @@ However, we’ll only cover the flagship and add to it.
 ## Flagship
 
 **Decaying Energetic Remembering Selective Stateful Space Double Filter V2**  
-**DERS3DFv2**
+**DERS3DFv3.3**
 
-Math Removed temporarily.
+Math being re-added soon.
 
 ---
 
 ## Other development ideas
 
-### Reactivating Intelligent Sliding Window Attention
+### Reactivating Intelligent Sliding Window Attention (KEPT)
 
 Base: Grouped Query Latent Attention  
 By default: W=3, NetLayerDepth=2, causal.
@@ -64,7 +61,7 @@ Reactivation decays based on:
 
 Blocks are also separated into context groups.
 
-### Dual Mixture of Recursions
+### Dual Mixture of Recursions (KEPT: OG by Deepmind)
 
 3 unique layers.  
 Each layer loops recursively 1x minimum, 4x maximum.
@@ -77,9 +74,9 @@ AA-BBB-C-DD
 
 An outer loop runs up to 3 times, limited to 32 total loops including inner loops.
 
-Stolen from Deepmind!
+By Deepmind ([Bae et al., 2025](https://arxiv.org/abs/2507.10524)).
 
-### Mixture of Experts
+### Mixture of Experts (KEPT!)
 
 8 routed + 1 shared.
 
@@ -101,15 +98,13 @@ Routing limits:
 - minimum 1 expert per round (excluding shared)
 - maximum 3 experts per round (excluding shared)
 
-### Engram Hash Storage
+### Engram Hash Storage (KEPT)
 
 - Cold: base training data
 - Global: general learned information and RAG
 - Learned: current learned information
 - Active: affective information and data
 
-### DeepEmbeddings
-
-Edit by Human: Where'd it go?
+### DeepEmbeddings (KEPT, but used differently)
 
 Vector factorization of matrices for disk storage and temporary use in RAM.
